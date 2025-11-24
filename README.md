@@ -13,7 +13,6 @@
 
 <div align="center">
 
-### 🛰️ `charles.future0x77@outlook.com`  
 ### 🧬 AI Engineer • MCP Developer • Dendrite Architect  
 ### 🔮 Reinforcement Learning | Model Reasoning | Synthetic Intelligence
 
