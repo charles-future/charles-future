@@ -35,17 +35,69 @@ I engineer **intelligent systems** with a focus on:
 
 ---
 
-# 🔧 **TECH MODULES: INSTALLED**
+## 🧰 Skills & Tech Stack
 
-### 🧠 **AI / LLM Systems**
+### 🤖 LLM & AI Engineering
+![OpenAI](https://img.shields.io/badge/OpenAI_Modeling-412991?logo=openai)
+![Anthropic](https://img.shields.io/badge/Anthropic-000000)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFDF4F)
+![MCP](https://img.shields.io/badge/Model_Control_Protocol-00E1FF)
+![Dendrite](https://img.shields.io/badge/Dendrite_AI-00FFA9)
+![VectorDB](https://img.shields.io/badge/Vector_Databases-FF4F8B)
 
-### ⚡ **Machine Learning / RL**
+### 🧬 ML / Deep Learning
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00)
+![JAX](https://img.shields.io/badge/JAX-F7E300)
+![RL](https://img.shields.io/badge/Reinforcement_Learning-0080FF)
+![RLHF](https://img.shields.io/badge/RLHF-FF0099)
 
-### 🛠️ **Engineering & Infrastructure**
+### 🛠️ Programming & Frameworks
+![Python](https://img.shields.io/badge/Python-3776AB)
+![Node.js](https://img.shields.io/badge/Node.js-339933)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688)
+![LangChain](https://img.shields.io/badge/LangChain-1C3D5A)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-0E6FF2)
 
-### 🧬 Experimental Systems
+### ⚙️ MLOps / Systems
+![Docker](https://img.shields.io/badge/Docker-2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2)
+![W&B](https://img.shields.io/badge/Weights_&_Biases-FFBE00)
+![Ray](https://img.shields.io/badge/Ray-028CF0)
+![Redis](https://img.shields.io/badge/Redis-DC382D)
 
 ---
+
+## 🧱 Core Capabilities
+
+### 🔥 LLM Development & Reasoning Systems
+- Advanced prompting & reasoning chain design  
+- Tool-using agent frameworks  
+- Dynamic memory & self-reflection loops  
+- RAG optimization, context routing, hybrid retrieval  
+
+### 🜁 Reinforcement Learning (RL & RLHF)
+- Policy optimization & exploration strategies  
+- Reward model training  
+- Synthetic preference generation  
+- RL pipelines for LLM alignment  
+
+### ⚡ MCP & System Architecture
+- MCP tool development (OpenAI ecosystem)  
+- Complex multi-tool orchestration  
+- Intelligent workflow automation  
+- Model-based function routing  
+
+### 🧬 Neural Models & Dendritic Design
+- Working with Dendrite-style processing  
+- Building hierarchical reasoning structures  
+- Sparse computation concepts  
+- Cognitive architecture experimentation  
+
+---
+
 
 # 🦾 **PROJECTS: ACTIVE MISSIONS**
 
